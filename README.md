@@ -17,7 +17,14 @@ An embedded monitoring and protection system for power transformers that tracks 
 - **Early Fault Prevention:** Detects overheating, oil leakage/low cooling oil, overload conditions, and under-voltage anomalies before catastrophic failure.
 
 ---
+## Working Model
 <img width="402" height="266" alt="Screenshot 2026-12-01 at 10 02 18 PM" src="https://github.com/user-attachments/assets/bfb5d68d-9562-4274-af4b-132ded1e6ef7" />
+
+## Circiut Diagram
+
+<img width="415" height="221" alt="Screenshot 2026-12-01 at 10 06 20 PM" src="https://github.com/user-attachments/assets/586d49ec-d079-47a2-9288-54db853405c8" />
+
+
 
 ## System Architecture
 
